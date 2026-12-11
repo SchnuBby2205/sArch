@@ -12,5 +12,6 @@
 prepend_keymap = [
   { on = ["g", "i"],  run = "shell --block -- lazygit", desc = "lazygit im aktuellen Ordner" },
   { on = ["g", "r"], run = "cd /programmieren/repos", desc = "Gehe zu /programmieren/repos" },
+  { on = ["g", "s"],  run = "cd /spiele", desc = "Gehe zu /spiele" },
   { on = ["g", "u"], run = "cd /run/media/$USER", desc = "USB-Laufwerke" },
 ]

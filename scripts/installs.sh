@@ -222,11 +222,11 @@ installBackup() {
     mountpoint -q "$BACKUP_MNT" || sudo mount "$BACKUP_DEV" "$BACKUP_MNT" \
       || { myPrint print red "Backup-Partition $BACKUP_DEV konnte nicht gemountet werden!\n"; return 1; }
 
-    linkBackup "$BACKUP_DIR/.local/share/lutris" "$HOME/.local/share/lutris"
-    linkBackup "$BACKUP_DIR/.zsh_history"        "$HOME/.zsh_history"
-    linkBackup "$BACKUP_DIR/.gitconfig"          "$HOME/.gitconfig"
-    linkBackup "$BACKUP_DIR/.git-credentials"    "$HOME/.git-credentials"
-    linkBackup "$BACKUP_DIR/.ts3client"          "$HOME/.ts3client"
+#   linkBackup "$BACKUP_DIR/.local/share/lutris" "$HOME/.local/share/lutris"
+#   linkBackup "$BACKUP_DIR/.zsh_history"        "$HOME/.zsh_history"
+#   linkBackup "$BACKUP_DIR/.gitconfig"          "$HOME/.gitconfig"
+#   linkBackup "$BACKUP_DIR/.git-credentials"    "$HOME/.git-credentials"
+#   linkBackup "$BACKUP_DIR/.ts3client"          "$HOME/.ts3client"
 
     # Firefox: Profil "Default User" durch Link auf das Backup-Profil ersetzen
     local ff="$_FF_DIR/$_FF_PROFILE"
